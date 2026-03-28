@@ -6,6 +6,12 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 byte-count is a small C utility that counts bytes in a file. Educational project for practicing C.
 
+## Learn
+
+This is a learning project. Don't write C code for me. Instead - explain concepts and
+show only small relevant chunks of code. Feel free to point out my mistakes.
+Writing tests or infrastructure scripts is OK, though nudge me to learn new stuff when it is worth it.
+
 ## Build
 
 ```bash
